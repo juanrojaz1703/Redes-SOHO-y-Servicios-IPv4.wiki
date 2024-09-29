@@ -1,2 +1,3 @@
 El laboratorio realizado en Cisco Packet Tracer tiene como objetivo la creación, configuración y verificación de una topología de red compleja que involucra diversos dispositivos de red, como routers, switches, PCs, dispositivos móviles y servidores. A través de la segmentación de la red utilizando VLANs (Virtual Local Area Networks) y la implementación de enlaces troncales, se busca optimizar la red, mejorar la seguridad y garantizar una correcta comunicación entre los diferentes segmentos.
+
 Adicionalmente, se configuraron servicios como DNS, DHCP, y un servidor web, los cuales se verificaron para asegurar que los dispositivos conectados puedan obtener direcciones IP dinámicas y acceder a recursos compartidos en la red.

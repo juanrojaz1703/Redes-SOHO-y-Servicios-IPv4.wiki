@@ -6,7 +6,9 @@ Se utilizó Cisco Packet Tracer para el diseño de una red que incluye:
 
 3. Servidores: Se configuraron servidores para proporcionar servicios esenciales como:
 > DNS: Resolución de nombres de dominio.
+
 > DHCP: Asignación dinámica de direcciones IP.
+
 > Web: Acceso a servicios web desde los dispositivos de la red
 
 

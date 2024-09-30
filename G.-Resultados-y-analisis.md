@@ -21,7 +21,7 @@
 
 El flujo bidireccional de datos entre los nodos terminales (PCs y dispositivos móviles) y el servidor web fue evaluado mediante tres aspectos clave:
 
-> - Consulta y respuesta DNS: Se capturó la interacción entre los dispositivos terminales y el servidor DNS, donde los PCs envían consultas DNS para resolver el dominio "jmalk.net" y obtener la IP del servidor web. Este proceso confirma la correcta resolución de nombres y el flujo bidireccional de la solicitud y respuesta DNS.
+> - Consulta y respuesta DNS: Se capturó la interacción entre los dispositivos terminales y el servidor DNS, donde los PCs envían consultas DNS para resolver el dominio " apjervc.net" y obtener la IP del servidor web. Este proceso confirma la correcta resolución de nombres y el flujo bidireccional de la solicitud y respuesta DNS.
 ---
 
 > - Acceso al servidor web (HTTP): Se verificó el acceso de los PCs al servidor web utilizando el protocolo HTTP. El PC envía una solicitud HTTP y recibe la respuesta correspondiente para visualizar la página, lo que confirma el correcto flujo de datos bidireccional entre los nodos y el servidor.
